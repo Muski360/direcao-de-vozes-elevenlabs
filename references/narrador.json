@@ -1,0 +1,10 @@
+{
+  "papel": "NARRADOR",
+  "nome": "Gabriel - Casual",
+  "voice_id": "BECjFqjKpX1jVslC0trK",
+  "model_id": "eleven_v4",
+  "idioma_avaliado": "pt-BR",
+  "perfil": "Conversa direta, natural, com articulação clara e projeção constante. Conduzir viradas pela intenção e pelo ritmo. Evitar sussurro, voz fraca e queda de energia.",
+  "origem": "Escolha definitiva do usuário. ID conferido em creative_list_voices.",
+  "evidencia": "Prévia e duas tomadas ouvidas em PT-BR. O teste com sussurro foi descartado como referência de direção. Outros idiomas não avaliados."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direção de vozes com ElevenLabs"
+  short_description: "Dirija narração e personagens do roteiro ao vídeo"
+  default_prompt: "Use $direcao-de-vozes-elevenlabs para selecionar e dirigir o elenco da minha história com o narrador universal."

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+producao.json
+*.mp3
+*.wav
